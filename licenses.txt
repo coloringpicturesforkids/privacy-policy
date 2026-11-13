@@ -11,7 +11,7 @@ For dual-licensed packages the permissive option is used:
   (BSD-3-Clause OR GPL-2.0) -> BSD-3-Clause, (MIT OR CC0-1.0) -> MIT
 
 ==============================================================================
-PAKETE / PACKAGES (784)
+PAKETE / PACKAGES (792)
 ==============================================================================
 
 @babel/code-frame 7.29.7
@@ -447,11 +447,59 @@ PAKETE / PACKAGES (784)
   Copyright (c) 2018-present NAVER Corp.
   Copyright (C) 2011-2017 by Jorik Tangelder (Eight Media)
 
+@expo-google-fonts/baloo-2 0.4.2
+  License: MIT AND OFL-1.1
+  Source:  https://github.com/expo/google-fonts
+  Copyright (c) 2020 Expo
+  Copyright 2019 The Baloo 2 Project Authors (https://github.com/EkType/Baloo2)
+
+@expo-google-fonts/baloo-da-2 0.4.2
+  License: MIT AND OFL-1.1
+  Source:  https://github.com/expo/google-fonts
+  Copyright (c) 2020 Expo
+  Copyright 2019 The Baloo 2 Project Authors (https://github.com/EkType/Baloo2)
+
 @expo-google-fonts/fredoka 0.4.1
   License: MIT AND OFL-1.1
   Source:  https://github.com/expo/google-fonts
   Copyright (c) 2020 Expo
   Copyright 2016 The Fredoka Project Authors (https://github.com/hafontia/Fredoka-One)
+
+@expo-google-fonts/jua 0.4.1
+  License: MIT AND OFL-1.1
+  Source:  https://github.com/expo/google-fonts
+  Copyright (c) 2020 Expo
+  Copyright 2018 The Jua Project Authors
+
+@expo-google-fonts/m-plus-rounded-1c 0.4.4
+  License: MIT AND OFL-1.1
+  Source:  https://github.com/expo/google-fonts
+  Copyright (c) 2020 Expo
+  Copyright 2021 The M+ FONTS Project Authors (https://github.com/coz-m/MPLUS_FONTS)
+
+@expo-google-fonts/mali 0.4.1
+  License: MIT AND OFL-1.1
+  Source:  https://github.com/expo/google-fonts
+  Copyright (c) 2020 Expo
+  Copyright 2018 The Mali Project Authors (https://github.com/cadsondemak/Mali)
+
+@expo-google-fonts/noto-sans-sc 0.4.4
+  License: MIT AND OFL-1.1
+  Source:  https://github.com/expo/google-fonts
+  Copyright (c) 2020 Expo
+  Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'
+
+@expo-google-fonts/noto-sans-tc 0.4.4
+  License: MIT AND OFL-1.1
+  Source:  https://github.com/expo/google-fonts
+  Copyright (c) 2020 Expo
+  Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'
+
+@expo-google-fonts/nunito 0.4.2
+  License: MIT AND OFL-1.1
+  Source:  https://github.com/expo/google-fonts
+  Copyright (c) 2020 Expo
+  Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito)
 
 @expo/cli 57.0.25
   License: MIT
